@@ -1,0 +1,5 @@
+{
+  "name": "Planificador Académico con IA",
+  "description": "Un cronograma interactivo que muestra eventos y exámenes futuros. Incluye una cuenta regresiva para fechas importantes y permite a los usuarios agregar nuevos eventos a través de un asistente de chat conversacional con IA.",
+  "requestFramePermissions": []
+}

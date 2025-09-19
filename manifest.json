@@ -1,0 +1,21 @@
+{
+  "short_name": "Planificador IA",
+  "name": "Planificador Académico con IA",
+  "description": "Un cronograma interactivo para organizar tu vida académica con ayuda de IA.",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1c1917",
+  "background_color": "#1c1917"
+}
